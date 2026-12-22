@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+
+# Allow the example template
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+credentials.json
+token.json
